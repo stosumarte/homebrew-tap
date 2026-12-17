@@ -10,4 +10,5 @@ Homebrew formulae by stosumarte.
 brew install stosumarte/tap/lobby
 ```
 
-Every day at 18:05 UTC the `brew bump` workflow looks for new releases and opens a pull request with the new version.
+Each lobby release updates `Formula/lobby.rb` here by itself (lobby's release workflow).
+If that ever fails, the daily `brew bump` workflow (18:05 UTC) opens a pull request with the new version.
