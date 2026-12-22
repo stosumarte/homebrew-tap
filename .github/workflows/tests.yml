@@ -17,8 +17,10 @@ jobs:
   test-bot:
     strategy:
       matrix:
-        os: [ macos-26 ]
-        include:
+        # macOS only on pull requests, where the formulae are installed: on a push the steps only check the
+        # syntax, as on Linux, and a macOS runner GitHub can't find in 15 minutes fails the whole run
+        os: ${{ fromJSON(github.event_name == 'pull_request' && '["macos-26"]' || '["ubuntu-latest"]') }}
+        include: # on a push this only adds the container to the ubuntu-latest above
           - os: ubuntu-latest
             container:
               image: ghcr.io/homebrew/brew:main
