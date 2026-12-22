@@ -8,7 +8,7 @@ class Intercom < Formula
   depends_on "tmux"
 
   def install
-    pkgshare.install "intercom", "tmux.conf"
+    pkgshare.install "intercom", *Dir["*.conf", "themes"]
     bin.install_symlink pkgshare/"intercom"
   end
 
