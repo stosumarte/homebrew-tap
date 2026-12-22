@@ -1,8 +1,8 @@
 class Lobby < Formula
   desc "Launcher for new terminal tabs: shell, Claude Code and project folders"
   homepage "https://github.com/stosumarte/lobby"
-  url "https://github.com/stosumarte/lobby/archive/refs/tags/v0.3.5.tar.gz"
-  sha256 "862b504a7565ad8eec5e7a86ac82f53ab0cfb5e4837faf16ac25add70c91d71b"
+  url "https://github.com/stosumarte/lobby/archive/refs/tags/v0.4.0.tar.gz"
+  sha256 "5867b418dff887b544a587b486788bead1d8591a1a8b47d64ec85200dfc69d12"
   license "GPL-3.0-only"
 
   def install
