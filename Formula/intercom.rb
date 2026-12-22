@@ -1,8 +1,8 @@
 class Intercom < Formula
   desc "Tab bar and window menu for tmux, made for touch screens"
   homepage "https://github.com/stosumarte/intercom"
-  url "https://github.com/stosumarte/intercom/archive/refs/tags/v0.1.0.tar.gz"
-  sha256 "65de3c84d33de6ff7f22b09092082baa14ff18618ff567003ccd1034c6a8c334"
+  url "https://github.com/stosumarte/intercom/archive/refs/tags/v0.2.0.tar.gz"
+  sha256 "02e2c6d745ad3ccb0be1a0b12194fa8146be7807b43dbb99f0fad032e81b8762"
   license "GPL-3.0-only"
 
   depends_on "tmux"
